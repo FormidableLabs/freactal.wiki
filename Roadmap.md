@@ -1,7 +1,3 @@
-This is a deeper log for the Freactal documentation. I will be moving more of the freactal documentation here and off the readme. 
-
-# Roadmap
-
 ## Renaming effects to actions; removing indirect function
 
 Seems to be the dialect of react is actions so... also, instead of returning a function mutator, we are simply returning a new state. I.e., the action itself is the mutator. 
