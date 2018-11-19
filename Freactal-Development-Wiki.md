@@ -34,4 +34,4 @@ xStream is RxJS in 30k. It is a useful concept for state updates, and blending p
 
 ## Using the React 16.x Context for updates. 
 
-
+Internally it is a much more efficient way to update the DOM tree with state values. Keep in mind, this will be for the internal React tree. Provision will be made for injection of React into the library to prevent duplication of React instances/source. 
